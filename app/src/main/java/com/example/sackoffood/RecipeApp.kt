@@ -25,7 +25,7 @@ fun RecipeApp(navController: NavHostController){
             val category = navController.previousBackStackEntry?.savedStateHandle?.
             get<Category>("cat")?:Category("","","","")
 
-//            CategoryDetailScreen(category = category)
+            CategoryDetailScreen(category = category)
         }
 
     }
